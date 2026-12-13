@@ -30,7 +30,7 @@ async function initSeller(){
   }
 
   let sellerFilter = { id : sellerId };
-  let fileSeller = {file: "data.seller", nama: "seller", obj:true, filter:{ [Object.keys(sellerFilter)] : sellerFilter[Object.keys(sellerFilter)] }, repo:{username:"wahyuajismustofa",repo:"dekeku"}};
+  let fileSeller = {file: "data.seller", nama: "seller", obj:true, filter:{ [Object.keys(sellerFilter)] : sellerFilter[Object.keys(sellerFilter)] }, repo:{username:"wahyuajismustofa30",repo:"dekeku"}};
   _dF.pushUniqueObj(dekeku.daftarJson,"nama",fileSeller);
   await _dF.loadAllData();
   await configDataSeller(sellerFilter,fileSeller);
